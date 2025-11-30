@@ -1,4 +1,4 @@
-package com.kmit.samplejavamaven;
+package com.app.kmit.MavenJavaPractice;
 
 /**
  * Hello world!
@@ -8,6 +8,6 @@ public class App
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hey buddy!" );
+        System.out.println( "Hello World!" );
     }
 }

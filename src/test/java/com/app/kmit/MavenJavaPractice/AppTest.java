@@ -1,4 +1,4 @@
-package com.kmit.samplejavamaven;
+package com.app.kmit.MavenJavaPractice;
 
 import static org.junit.Assert.assertTrue;
 
